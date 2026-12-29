@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Can Rumi work in siSwati, Xitsonga and isiNdebele?</title>
-<meta name="description" content="How well Rumi, an AI teaching assistant, plans lessons, listens and speaks in siSwati, Xitsonga and isiNdebele.">
+<meta name="description" content="How well Rumi, an AI teaching assistant, plans lessons, listens, coaches and speaks in siSwati, Xitsonga and isiNdebele.">
 <link rel="icon" type="image/png" href="assets/img/rumi-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,76 +17,82 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="inner">
   <a class="brand" href="index.html" aria-label="Rumi in South African languages — overview"><img src="assets/img/rumi-mark.png" alt="Rumi"><span>South African languages</span></a>
-  <nav class="lang-switch" aria-label="Pages"><a href="index.html" aria-current="page">Overview</a><a href="ss.html">siSwati</a><a href="ts.html">Xitsonga</a><a href="nr.html">isiNdebele</a><a href="speak.html">Speaking review</a><a href="summary.html">Summary</a></nav>
+  <nav class="lang-switch" aria-label="Languages">
+    <a href="index.html" aria-current="page">Overview</a>
+    <a href="ss.html" lang="ss">siSwati</a>
+    <a href="ts.html" lang="ts">Xitsonga</a>
+    <a href="nr.html" lang="nr">isiNdebele</a>
+    <a href="speak.html"><span class="nav-long">Speaking review</span><span class="nav-short">Speak</span></a>
+  </nav>
 </div></header>
 <div class="layout">
-  <aside class="toc-desktop"><nav class="toc"><p class="toc-title">On this page</p><ol><li><a href="#answer">The answer</a></li><li><a href="#scores">The scores at a glance</a></li><li><a href="#earlier">The earlier suite of languages</a></li><li><a href="#method">How we tested</a></li><li><a href="#languages">The three languages</a></li><li><a href="#ship">What it would take to ship</a></li><li><a href="#cost">What this cost</a></li><li><a href="#sources">Sources</a></li></ol></nav></aside>
+  <aside class="toc-desktop" id="toc-desktop"></aside>
   <main id="main">
+    <details class="toc-mobile" id="toc-mobile"></details>
+    <section id="answer" class="hero" data-toc data-toc-label="The answer">
+      <p class="kicker" data-copy="index.meta.subtitle"></p>
+      <h1 data-copy="index.meta.title"></h1>
+      <p class="answer" data-copy="index.answer.lead"></p>
+      <div class="prose" data-copy-block="index.answer.bullets"></div>
+      <h3 data-copy="index.answer.conditions_heading" style="margin-top:20px"></h3>
+      <ol class="conditions" id="conditions"></ol>
+      <p class="note" style="margin-top:16px" data-copy="index.meta.dateline"></p>
+    </section>
+    <section id="scores" class="block sub" data-toc data-toc-sub>
+      <h2 data-copy="index.answer.table_heading"></h2>
+      <div class="table-wrap stack" id="summary-table"></div>
+      <p class="note" style="margin-top:10px"><span data-copy="index.answer.table_note"></span> <span data-copy="index.answer.native_ear"></span></p>
+    </section>
 
-<section id="answer" class="hero" style="padding-top:28px">
-  <p class="kicker">Rumi in South African languages · second round · measured 24–25 December 2026</p>
-  <h1>Can Rumi work in siSwati, Xitsonga and isiNdebele?</h1>
-  <p class="answer lede">On the automated tests, yes: all three score GREEN on every test we could run. The honest limit: no first-language speaker has seen or heard any of it, and no commercial provider officially supports these languages.</p>
-  <div class="prose"><ul class="bullets">
-   <li>Reading the official books and listening to read speech are strong: the best engines get 3.5% to 5.0% of characters wrong, against 1.2% to 1.8% for English on the same corpus.</li>
-   <li>In Xitsonga the best listener is not a commercial product: an open speech model trained on South African speech by a university group gets 3.5% of characters wrong, against 5.1% for the best commercial engine<sup><a href="#src-14">[14]</a></sup>. The plain version of that model, never taught these languages, is unusable (46.9% or more wrong). A small amount of local training data matters more than model size.</li>
-   <li>Lesson plans pass every automated check, but two of the three checks are at their ceiling and cannot tell good language from plausible language. The writers themselves flagged dozens of phrases for a coach.</li>
-   <li>Coaching, measured on public lesson recordings: siSwati 9.5 on 2 recordings; Xitsonga 10.0 on 3 recordings; isiNdebele not measurable (no lesson recording). The score shows Rumi quotes the transcript faithfully and reads a lesson the same way three times. The recordings are not VVOB's and the transcripts are machine-made.</li>
-   <li>Speaking is the weakest evidence: a machine recovers the words spoken by South African voices, but the voice engine does not offer these languages and nobody has yet said whether it sounds right.</li>
-  </ul></div>
-  <h3 style="margin-top:20px">Three conditions before a teacher sees it</h3>
-  <ol class="conditions">
-   <li>A first-language Foundation Phase teacher or coach reviews the flagged phrases, one lesson and the six spoken sentences: about an hour per language.</li>
-   <li>First-language listeners rate the South African voices blind on the speaking review. Native ratings, not a machine, pick the voice.</li>
-   <li>One phone-recorded classroom lesson per language from VVOB, with a short human-checked transcript, so listening and coaching are measured on VVOB's own classrooms and not on read speech and public video. isiNdebele has no lesson recording at all yet.</li>
-  </ol>
-</section>
-<section id="scores" class="block sub">
-  <h2>The scores at a glance</h2>
-  <div class="table-wrap"><table class="summary"><thead><tr><th>Language</th><th>Lesson plans</th><th>Listening</th><th>Coaching</th><th>Speaking</th><th>Verdict</th></tr></thead><tbody><tr><td><a href="ss.html"><strong>siSwati</strong></a></td><td><a class="chip measured" href="ss.html#lesson-plans"><span class="v">9.9</span><span class="of">/10</span><span class="l">measured</span></a></td><td><a class="chip measured" href="ss.html#listening"><span class="v">9.2</span><span class="of">/10</span><span class="l">measured</span></a></td><td><a class="chip measured" href="ss.html#coaching"><span class="v">9.5</span><span class="of">/10</span><span class="l">measured</span></a></td><td><a class="chip machine" href="ss.html#speaking"><span class="v">10.0</span><span class="of">/10</span><span class="l">intelligible to a machine</span></a></td><td><span class="chip verdict green"><span class="v">GREEN</span></span><br><span class="note">4 of 4 tests run</span></td></tr><tr><td><a href="ts.html"><strong>Xitsonga</strong></a></td><td><a class="chip measured" href="ts.html#lesson-plans"><span class="v">9.9</span><span class="of">/10</span><span class="l">measured</span></a></td><td><a class="chip measured" href="ts.html#listening"><span class="v">9.3</span><span class="of">/10</span><span class="l">measured</span></a></td><td><a class="chip measured" href="ts.html#coaching"><span class="v">10.0</span><span class="of">/10</span><span class="l">measured</span></a></td><td><a class="chip machine" href="ts.html#speaking"><span class="v">9.8</span><span class="of">/10</span><span class="l">intelligible to a machine</span></a></td><td><span class="chip verdict green"><span class="v">GREEN</span></span><br><span class="note">4 of 4 tests run</span></td></tr><tr><td><a href="nr.html"><strong>isiNdebele</strong></a></td><td><a class="chip measured" href="nr.html#lesson-plans"><span class="v">9.9</span><span class="of">/10</span><span class="l">measured</span></a></td><td><a class="chip measured" href="nr.html#listening"><span class="v">9.0</span><span class="of">/10</span><span class="l">measured</span></a></td><td><a class="chip pending" href="nr.html#coaching"><span class="v">not measurable</span><span class="l"></span></a></td><td><a class="chip machine" href="nr.html#speaking"><span class="v">9.8</span><span class="of">/10</span><span class="l">intelligible to a machine</span></a></td><td><span class="chip verdict green"><span class="v">GREEN</span></span><br><span class="note">3 of 4 tests run</span></td></tr></tbody></table></div>
-  <p class="note" style="margin-top:10px">Scores are out of 10 and never round up. GREEN: every test run scored 7 or more. AMBER: one landed between 4 and 7. RED: one fell below 4. Native ear: none yet for this round.</p>
-</section>
-<section id="earlier" class="block sub">
-  <h3>The earlier suite of languages</h3>
-  <div class="prose"><p>The same four tests were run in October 2026 on isiZulu, isiXhosa and Sesotho, and more briefly on Sepedi, Afrikaans and Setswana<sup><a href="#src-10">[10]</a></sup>. All six came out GREEN on the automated tests: lesson plans 9.2 to 9.9, listening 7.8 to 9.1, coaching 9.3 to 9.5, speaking 9.3 to 9.9. The scores here sit in the same range, but the two sets are not strictly like for like: the speech recordings differ, the reader models are newer, and coaching here used public recordings.</p></div>
-</section>
-<section id="method" class="block">
-  <h2>How we tested</h2>
-  <div class="prose"><p class="lede">Four tests; every score compares Rumi's output with a known-good reference by script.</p>
-  <ul class="bullets">
-   <li><strong>Lesson plans.</strong> A vision model reads the official CAPS pages and the Department's Grade 1 workbook<sup><a href="#src-1">[1]</a></sup><sup><a href="#src-4">[4]</a></sup>; a planner cuts Term 1 into fifty traceable days; a writer drafts a full scripted lesson. Checked by: letter-by-letter page reading, traceable references, real-word share against published readers<sup><a href="#src-7">[7]</a></sup>, a World Bank structure checklist<sup><a href="#src-9">[9]</a></sup> and back-translation.</li>
-   <li><strong>Listening.</strong> Each engine transcribes 70 short read prompts per language that have human transcripts<sup><a href="#src-8">[8]</a></sup>; South African English from the same corpus is the control.</li>
-   <li><strong>Coaching.</strong> Rumi reads the transcript of a public lesson recording<sup><a href="#src-11">[11]</a></sup><sup><a href="#src-12">[12]</a></sup> three times and writes a coaching report. A script checks that every longer quote is word for word in the transcript, that every part of the report is filled, and that the three readings agree.</li>
-   <li><strong>Speaking.</strong> Six sentences are spoken by eight voices, transcribed back by a listening engine, and compared with the text.</li>
-  </ul></div>
-  <div class="labels-key grid-2">
-   <div class="card"><span class="chip measured"><span class="v"></span><span class="l">measured</span></span> <span class="note">a script compared Rumi's output with a known-good reference</span></div>
-   <div class="card"><span class="chip proxy"><span class="v"></span><span class="l">proxy</span></span> <span class="note">two engines compared with each other on public recordings that have no human transcript; agreement is not accuracy</span></div>
-   <div class="card"><span class="chip ai"><span class="v"></span><span class="l">AI-judged</span></span> <span class="note">a second AI model judged it; shown beside scores, never inside a verdict. AI judges are weak in low-resource languages</span></div>
-   <div class="card"><span class="chip machine"><span class="v"></span><span class="l">intelligible to a machine</span></span> <span class="note">a machine recovered the spoken words; says nothing about how natural the voice is</span></div>
-  </div>
-  <p class="note" style="margin-top:12px">Feasibility-sized samples, not a benchmark: 66 official pages, 18 lessons and 3 term plans, 280 read speech clips, 6 public recordings, 6 spoken sentences in 8 voices per language.</p>
-</section>
-<section id="languages" class="block">
-  <h2>The three languages</h2>
-  <div class="grid-3"><a class="card lang-card" href="ss.html" style="text-decoration:none"><h3>siSwati</h3><p>Best listening engine: 3.7% of characters wrong; 6 phrases for a coach to check.</p><span class="note">Open siSwati →</span></a><a class="card lang-card" href="ts.html" style="text-decoration:none"><h3>Xitsonga</h3><p>Best listening engine: 3.5% of characters wrong; 43 phrases for a coach to check.</p><span class="note">Open Xitsonga →</span></a><a class="card lang-card" href="nr.html" style="text-decoration:none"><h3>isiNdebele</h3><p>Best listening engine: 5.0% of characters wrong; 54 phrases for a coach to check.</p><span class="note">Open isiNdebele →</span></a></div>
-</section>
-<section id="ship" class="block">
-  <h2>What it would take to ship</h2>
-  <div class="table-wrap"><table class="summary"><thead><tr><th>Action</th><th>Languages</th><th>Who</th></tr></thead><tbody><tr><td>Review the flagged lesson phrases and lines, and the six spoken sentences</td><td>all three</td><td>one Foundation Phase teacher or coach per language, about an hour</td></tr><tr><td>Rate the South African voices blind on the speaking review</td><td>all three</td><td>first-language listeners, ten minutes each</td></tr><tr><td>Record one consented three-minute clip per language if no library voice passes</td><td>all three</td><td>VVOB</td></tr><tr><td>Share one phone-recorded classroom lesson per language, with a short checked transcript</td><td>all three; isiNdebele first, it has none</td><td>VVOB</td></tr><tr><td>Use the best-scoring engine per language for transcription, with a second engine as an agreement gate</td><td>all three</td><td>Rumi</td></tr><tr><td>Keep the back-translation check and the uncertain-phrase list in the lesson pipeline</td><td>all three</td><td>Rumi</td></tr></tbody></table></div>
-</section>
-<section id="cost" class="block sub">
-  <h3>What this cost</h3>
-  <div class="table-wrap"><table class="summary"><thead><tr><th>Spend</th><th>Amount</th></tr></thead><tbody><tr><td>Page reading</td><td>$4.03</td></tr><tr><td>Lessons</td><td>$9.14</td></tr><tr><td>Listening</td><td>$6.87</td></tr><tr><td>Speaking (the listening half)</td><td>$3.55</td></tr><tr><td>Public recordings and coaching</td><td>$4.60</td></tr><tr><td>Total</td><td>$28.20</td></tr></tbody></table></div>
-  <p class="note" style="margin-top:8px">Metered model calls. Voice synthesis ran on a subscription and is not metered here; the open speech models ran on our own machine at no charge.</p>
-</section>
-<section id="sources" class="block">
-  <h2>Sources</h2>
-  <ol class="footnotes"><li id="src-1" value="1"><a href="https://www.education.gov.za/LinkClick.aspx?fileticket=wDcTwA8MsP8%3d&amp;tabid=571&amp;portalid=0&amp;mid=1560&amp;forcedownload=true">CAPS Foundation Phase Home Language Grades R–3, siSwati edition (PDF)</a>. Department of Basic Education, South Africa. <span class="note">© Department of Basic Education; free public download; excerpts shown with attribution</span></li><li id="src-2" value="2"><a href="https://www.education.gov.za/LinkClick.aspx?fileticket=Svo8DWYE5N4%3d&amp;tabid=571&amp;portalid=0&amp;mid=1560&amp;forcedownload=true">CAPS Foundation Phase Home Language Grades R–3, Xitsonga edition (PDF)</a>. Department of Basic Education, South Africa. <span class="note">© Department of Basic Education; free public download; excerpts shown with attribution</span></li><li id="src-3" value="3"><a href="https://www.education.gov.za/LinkClick.aspx?fileticket=vwrMWiq5Ws4%3d&amp;tabid=571&amp;portalid=0&amp;mid=1560&amp;forcedownload=true">CAPS Foundation Phase Home Language Grades R–3, isiNdebele edition (PDF)</a>. Department of Basic Education, South Africa. <span class="note">© Department of Basic Education; free public download; excerpts shown with attribution</span></li><li id="src-4" value="4"><a href="https://www.education.gov.za/LinkClick.aspx?fileticket=aVImRceCKQg%3d&amp;tabid=5726&amp;portalid=0&amp;mid=14755&amp;forcedownload=true">Rainbow Workbook Grade 1 siSwati Home Language, Book 1 (Terms 1–2), 2026 listing, 142 pages (PDF)</a>. Department of Basic Education, South Africa. <span class="note">© Department of Basic Education; free public download; one page shown with attribution</span></li><li id="src-5" value="5"><a href="https://www.education.gov.za/LinkClick.aspx?fileticket=CXHHr-wUNq4%3d&amp;tabid=5726&amp;portalid=0&amp;mid=14755&amp;forcedownload=true">Rainbow Workbook Grade 1 Xitsonga Home Language, Book 1 (Terms 1–2), 2026 listing, 142 pages (PDF)</a>. Department of Basic Education, South Africa. <span class="note">© Department of Basic Education; free public download; one page shown with attribution</span></li><li id="src-6" value="6"><a href="https://www.education.gov.za/LinkClick.aspx?fileticket=8UzFBYTW2AE%3d&amp;tabid=5726&amp;portalid=0&amp;mid=14755&amp;forcedownload=true">Rainbow Workbook Grade 1 isiNdebele Home Language, Book 1 (Terms 1–2), 2026 listing, 142 pages (PDF)</a>. Department of Basic Education, South Africa. <span class="note">© Department of Basic Education; free public download; one page shown with attribution</span></li><li id="src-7" value="7"><a href="https://github.com/global-asp/asp-source">African Storybook readers in siSwati, Xitsonga and isiNdebele (South Africa), text taken from the Global African Storybook Project mirror (asp-source, commit b5c3d5b); only stories marked CC BY were used as the real-word reference</a>. African Storybook Initiative (Saide); Global-ASP mirror. <span class="note">Creative Commons Attribution 4.0 (per story; CC BY-NC stories excluded)</span></li><li id="src-8" value="8"><a href="https://huggingface.co/datasets/danielshaps/nchlt_speech_ssw">NCHLT Speech Corpus, test split (short read prompts with human transcripts): siSwati, Xitsonga, isiNdebele, South African English</a>. CSIR / North-West University for the Department of Sport, Arts and Culture; Barnard et al.; via SADiLaR. <span class="note">Creative Commons Attribution 3.0</span></li><li id="src-9" value="9"><a href="https://documents1.worldbank.org/curated/en/676201616097288750/pdf/Teachers-Guide-Diagnostic-Tool-Manual.pdf">Teacher&#x27;s Guide Diagnostic Tool Manual, Vol. 1 (Coach programme); the structure checklist used beside the lesson-plan score</a>. World Bank; Elaine Ding. <span class="note">Creative Commons Attribution 4.0 IGO</span></li><li id="src-10" value="10"><a href="https://hyasin270.github.io/rumi-za-languages/">Rumi in South African languages: an earlier round of the same tests on isiZulu, isiXhosa and Sesotho (and, more briefly, Sepedi, Afrikaans and Setswana)</a>. Rumi (Taleemabad), with VVOB and Funda Wande. <span class="note">The tests and score formulas on this site follow that round; its results were computed 24 October 2026</span></li><li id="src-11" value="11"><a href="https://www.youtube.com/watch?v=43S1CApsGQ8">Two public siSwati lessons recorded for learners at home: “SISWATI LESSON” (Gauthier Mulongo, 2021) and “Umsindvo L,B,M (siSwati lesson)” (littleacademy faye, 2020)</a>. YouTube; the recordings belong to their uploaders. <span class="note">Public video, standard YouTube licence; linked, not re-hosted; used for analysis only; comes down on request</span></li><li id="src-12" value="12"><a href="https://www.youtube.com/watch?v=Lx4MBc2FrPM">Three public Xitsonga Foundation Phase classroom lessons: “Phonics - t Sound”, “Phonics mph &amp; Group Guided Reading” and “Shared Reading - Xitsonga HL” (2015)</a>. Mindset Teach on YouTube (Mindset Network). <span class="note">Public video, standard YouTube licence; linked, not re-hosted; used for analysis only; comes down on request</span></li><li id="src-13" value="13"><a href="https://www.youtube.com/watch?v=6IOIb6wEfts">A public isiNdebele radio interview: “Ikwekwezi FM interview Part 1” (2026). Not a lesson; used for the listening agreement check only</a>. Sbu Mathabathe on YouTube. <span class="note">Public video, standard YouTube licence; linked, not re-hosted; used for analysis only; comes down on request</span></li><li id="src-14" value="14"><a href="https://huggingface.co/dsfsi-anv/za-anv-multilingual-whisper-v3-turbo">Open Whisper speech models run on our own machine: OpenAI whisper-large-v3-turbo; the South African multilingual and Xitsonga fine-tunes by the Data Science for Social Impact group (dsfsi-anv); a small siSwati fine-tune (jxie)</a>. OpenAI; DSFSI, University of Pretoria (African Next Voices); Hugging Face. <span class="note">MIT (OpenAI and DSFSI models); the siSwati model states no licence</span></li></ol>
-</section>
+    <section id="method" class="block" data-toc>
+      <h2 data-copy="index.method.heading"></h2>
+      <div class="prose"><p class="lede" data-copy="index.method.lead"></p><div data-copy-block="index.method.bullets"></div></div>
+      <div class="grid-2" id="pipelines"></div>
+      <div class="labels-key" id="labels-key"></div>
+      <p class="note" data-copy="index.method.samples"></p>
+      <p class="note" data-copy="index.method.limits"></p>
+      <p class="note review-link" data-copy="index.method.review_line"></p>
+    </section>
+
+    <section id="languages" class="block" data-toc>
+      <h2 data-copy="index.languages.heading"></h2>
+      <p class="lede prose" data-copy="index.languages.lead"></p>
+      <div class="grid-3" id="lang-cards"></div>
+    </section>
+
+    <section id="scheme" class="block" data-toc>
+      <h2 data-copy="index.scheme.heading"></h2>
+      <div class="prose"><p class="lede" data-copy="index.scheme.lead"></p><div data-copy-block="index.scheme.bullets"></div></div>
+      <div id="scheme-host"></div>
+    </section>
+
+    <section id="earlier" class="block" data-toc>
+      <h2 data-copy="index.earlier.heading"></h2>
+      <p class="prose" data-copy="index.earlier.lead"></p>
+    </section>
+
+    <section id="ship" class="block" data-toc>
+      <h2 data-copy="index.ship.heading"></h2>
+      <p class="lede prose" data-copy="index.ship.lead"></p>
+      <div class="table-wrap" id="ship-table"></div>
+    </section>
+    <section id="cost" class="block sub" data-toc data-toc-sub>
+      <h3 data-copy="index.cost.heading"></h3>
+      <p class="prose" data-copy="index.cost.lead"></p>
+      <div class="table-wrap" id="cost-table" style="max-width:560px"></div>
+      <p class="note" style="margin-top:10px" data-copy="index.cost.note"></p>
+    </section>
+
+    <section id="sources" class="block" data-toc>
+      <h2 data-copy="index.sources.heading"></h2>
+      <p class="prose" data-copy="index.sources.lead"></p>
+      <div id="fn-host"></div>
+    </section>
   </main>
 </div>
-<footer class="site-footer"><p><img src="assets/img/rumi-mark.png" alt=""><span>Built by Rumi. Lesson plans, transcripts and voices on this site are Rumi drafts. Nothing here has been checked by a first-language speaker of siSwati, Xitsonga or isiNdebele yet.</span></p>
-<p>Measured 24–25 December 2026 · every number is labelled measured, proxy, AI-judged or intelligible to a machine.</p></footer>
+<footer class="site-footer"><p><img src="assets/img/rumi-mark.png" alt=""><span data-copy="index.footer.line"></span></p><p data-copy="index.footer.video_credit"></p></footer>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/karaoke.js"></script>
+<script src="assets/js/index-page.js"></script>
 </body>
 </html>

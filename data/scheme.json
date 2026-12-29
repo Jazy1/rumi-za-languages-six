@@ -1,0 +1,14 @@
+{
+ "sheet_url": "assets/sheets/term-plans.xlsx",
+ "results_url": "assets/sheets/results.xlsx",
+ "screenshot": "assets/img/scheme.png",
+ "facts_line": "Grade 1 Home Language, Term 1 · siSwati: 50 days, all references found on 50 · Xitsonga: 50 days, all references found on 50 · isiNdebele: 50 days, all references found on 50",
+ "sources": [
+  "fn-caps-ssw",
+  "fn-wb-ssw",
+  "fn-caps-tso",
+  "fn-wb-tso",
+  "fn-caps-nbl",
+  "fn-wb-nbl"
+ ]
+}

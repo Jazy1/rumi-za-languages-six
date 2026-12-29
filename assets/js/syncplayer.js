@@ -90,11 +90,14 @@
       this.list = el("ol", { class: "turns", "aria-live": "off", "aria-label": RZ.ui("transcript", "Transcript") });
       this.hint = el("li", { class: "hint" }, this.turns.length ? RZ.ui("press_play", "Press play — the transcript appears as the lesson is spoken.") : RZ.ui("coming_transcript", "The transcript is coming shortly."));
       this.list.append(this.hint);
+      ["wheel", "touchmove", "pointerdown", "keydown"].forEach((ev) => this.list.addEventListener(ev, () => (this.userAt = performance.now()), { passive: true }));
+      // like a chat: once the viewer scrolls away from the newest line the pane stops following, until they scroll back down to it
+      this.list.addEventListener("scroll", () => { if (this.userAt && performance.now() - this.userAt < 1200) this.detached = this.list.scrollHeight - this.list.clientHeight - this.list.scrollTop > 40; }, { passive: true });
       this.rows = this.turns.map((tu, i) => {
         const txt = el("span", { class: "txt-inner" });
         const caret = el("span", { class: "caret", "aria-hidden": "true" });
-        const en = el("div", { class: "en", hidden: true }, tu.en || "");
-        const enBtn = tu.en ? el("button", { class: "btn small en-t", type: "button", "aria-pressed": "false",
+        const en = el("div", { class: "en", hidden: !tu.en }, tu.en || "");
+        const enBtn = tu.en ? el("button", { class: "btn small en-t", type: "button", "aria-pressed": "true",
           "aria-label": `${RZ.ui("english", "English")} — ${RZ.fmt(tu.start)}`,
           onclick: (e) => { e.stopPropagation(); const on = en.hidden; en.hidden = !on; enBtn.setAttribute("aria-pressed", String(on)); } }, (this.opts.english || RZ.ui("english", "English"))) : null;
         const spk = String(tu.speaker || "").toLowerCase().replace(/[^a-z]+/g, "-").replace(/-+$/, "");
@@ -173,6 +176,7 @@
     loop() {
       let pollAt = 0;
       const tick = (now) => {
+        if (this.dead) return;
         if (now - pollAt > 250) { this.poll(); pollAt = now; }
         this.t = this.playing ? this.lastT + (now - this.lastPoll) / 1000 : this.lastT;
         this.update(this.t);
@@ -210,7 +214,7 @@
       const held = this.holdT != null && !this.playing && this.linked != null;   // a deep link pinned the pane; leave it there
       if (focus !== this.focus) {
         this.focus = focus;
-        if (focus >= 0 && !held) {
+        if (focus >= 0 && !held && !this.userBusy()) {
           const li = this.rows[focus].li;
           const top = li.offsetTop - this.list.offsetTop - 12;
           if (top < this.list.scrollTop || top + li.offsetHeight > this.list.scrollTop + this.list.clientHeight - 24) this.list.scrollTop = Math.max(0, top - 40);
@@ -223,18 +227,22 @@
           li.classList.add("now");
           // scroll the pane only, never the page
           const top = li.offsetTop - this.list.offsetTop - 12;
-          if (!held && top < this.list.scrollTop || top + li.offsetHeight > this.list.scrollTop + this.list.clientHeight - 24) this.list.scrollTop = Math.max(0, top - 40);
+          if (!this.userBusy() && (!held && top < this.list.scrollTop || top + li.offsetHeight > this.list.scrollTop + this.list.clientHeight - 24)) this.list.scrollTop = Math.max(0, top);
         }
         this.cur = cur;
       }
-      if (cur >= 0 && !this.showAll && !held) {
-        // keep the typing line in view while it grows
-        const li = this.rows[cur].li, bottom = li.offsetTop - this.list.offsetTop + li.offsetHeight;
-        if (bottom > this.list.scrollTop + this.list.clientHeight) this.list.scrollTop = bottom - this.list.clientHeight + 16;
+      if (cur >= 0 && !this.showAll && !held && !this.userBusy()) {
+        // a long line growing past the bottom: bring its start to the top of the pane (never pin it to the bottom edge)
+        const li = this.rows[cur].li, top = li.offsetTop - this.list.offsetTop - 12, bottom = top + li.offsetHeight + 12;
+        if (bottom > this.list.scrollTop + this.list.clientHeight && top > this.list.scrollTop) this.list.scrollTop = Math.max(0, top);
       }
     }
 
+    userBusy() { return !!this.detached; }
+    destroy() { this.dead = true; try { if (this.player && this.player.destroy) this.player.destroy(); else if (this.mediaEl) this.mediaEl.pause(); } catch (e) {} }
+
     seek(t, play) {
+      this.detached = false;
       if (!play && this.holdT != null) this.holdT = t;
       if (!this.player || !this.player.seekTo) {
         if (this.html5 || !play) return;

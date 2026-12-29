@@ -1,0 +1,144 @@
+{
+ "columns": [
+  {
+   "key": "Q1",
+   "title": "Lesson plans"
+  },
+  {
+   "key": "Q2",
+   "title": "Listening"
+  },
+  {
+   "key": "Q3",
+   "title": "Coaching"
+  },
+  {
+   "key": "Q4",
+   "title": "Speaking"
+  },
+  {
+   "key": "verdict",
+   "title": "Verdict"
+  }
+ ],
+ "rows": [
+  {
+   "code": "ss",
+   "name": "siSwati",
+   "page": "ss.html",
+   "cells": {
+    "Q1": {
+     "value": "9.9",
+     "label": "measured",
+     "href": "ss.html#lesson-plans"
+    },
+    "Q2": {
+     "value": "9.2",
+     "label": "measured",
+     "href": "ss.html#listening",
+     "note": "3.7% of characters wrong on read speech"
+    },
+    "Q3": {
+     "value": "9.5",
+     "label": "measured",
+     "href": "ss.html#coaching",
+     "note": "on 2 public lesson recordings, not VVOB; measures Rumi, not the teacher"
+    },
+    "Q4": {
+     "value": "10.0",
+     "label": "intelligible to a machine · no first-language listener yet",
+     "href": "ss.html#speaking",
+     "note": "round trip measured; no native listener yet"
+    },
+    "verdict": {
+     "value": "GREEN",
+     "label": "4 of 4 tests run",
+     "href": "ss.html#verdict"
+    }
+   }
+  },
+  {
+   "code": "ts",
+   "name": "Xitsonga",
+   "page": "ts.html",
+   "cells": {
+    "Q1": {
+     "value": "9.9",
+     "label": "measured",
+     "href": "ts.html#lesson-plans"
+    },
+    "Q2": {
+     "value": "9.3",
+     "label": "measured",
+     "href": "ts.html#listening",
+     "note": "3.5% of characters wrong on read speech"
+    },
+    "Q3": {
+     "value": "10.0",
+     "label": "measured",
+     "href": "ts.html#coaching",
+     "note": "on 3 public lesson recordings, not VVOB; measures Rumi, not the teacher"
+    },
+    "Q4": {
+     "value": "9.8",
+     "label": "intelligible to a machine · no first-language listener yet",
+     "href": "ts.html#speaking",
+     "note": "round trip measured; no native listener yet"
+    },
+    "verdict": {
+     "value": "GREEN",
+     "label": "4 of 4 tests run",
+     "href": "ts.html#verdict"
+    }
+   }
+  },
+  {
+   "code": "nr",
+   "name": "isiNdebele",
+   "page": "nr.html",
+   "cells": {
+    "Q1": {
+     "value": "9.9",
+     "label": "measured",
+     "href": "nr.html#lesson-plans"
+    },
+    "Q2": {
+     "value": "9.0",
+     "label": "measured",
+     "href": "nr.html#listening",
+     "note": "5.0% of characters wrong on read speech"
+    },
+    "Q3": {
+     "value": null,
+     "display": "not measurable",
+     "label": "not run",
+     "href": "nr.html#coaching",
+     "note": "no lesson recording exists yet"
+    },
+    "Q4": {
+     "value": "9.8",
+     "label": "intelligible to a machine · no first-language listener yet",
+     "href": "nr.html#speaking",
+     "note": "round trip measured; no native listener yet"
+    },
+    "verdict": {
+     "value": "GREEN",
+     "label": "3 of 4 tests run",
+     "href": "nr.html#verdict"
+    }
+   }
+  }
+ ],
+ "conditions": [
+  "A first-language Foundation Phase teacher or coach reviews the flagged phrases, one lesson and the six spoken sentences: about an hour per language.",
+  "First-language listeners rate the South African voices blind on the speaking review. Native ratings, not a machine, pick the voice.",
+  "One phone-recorded classroom lesson per language from VVOB, with a short checked transcript, so listening and coaching are measured on VVOB's own classrooms. isiNdebele has no lesson recording at all yet."
+ ],
+ "legend": {
+  "measured": "a script compared Rumi's output with a known-good reference",
+  "proxy": "two engines compared with each other on recordings that have no human transcript; agreement is not accuracy",
+  "AI-judged": "a second AI model judged it; shown beside scores, never inside a verdict",
+  "native ear pending": "no output on this site has been checked by a first-language speaker yet",
+  "verdict": "GREEN: every test run scored 7 or more out of 10. AMBER: one landed between 4 and 7. RED: one fell below 4. Rounding always goes against us: scores are cut down, error rates up."
+ }
+}

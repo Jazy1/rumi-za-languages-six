@@ -1,0 +1,454 @@
+{
+ "index.meta": {
+  "title": "Can Rumi work in siSwati, Xitsonga and isiNdebele?",
+  "subtitle": "Rumi in South African languages · siSwati, Xitsonga, isiNdebele",
+  "dateline": "Measured 24–25 December 2026 · every number is labelled measured, proxy, AI-judged or intelligible to a machine"
+ },
+ "index.answer": {
+  "heading": "The answer",
+  "lead": "On the automated tests, yes: all three score GREEN on every test we could run. The honest limit: no first-language speaker has seen or heard any of it, and no commercial provider officially supports these languages.",
+  "bullets": [
+   "Reading the official books and listening to read speech are strong: the best engines get 3.5% to 5.0% of characters wrong, against 1.2% to 1.8% for English.",
+   "Lesson plans pass every automated check, but two of the three checks are at their ceiling; the writers themselves flagged 103 phrases for a coach.",
+   "Coaching on public lesson recordings: siSwati 9.5; Xitsonga 10.0; isiNdebele not measurable. Speaking is the weakest evidence: a machine recovers the words, nobody has yet said it sounds right."
+  ],
+  "conditions_heading": "Three conditions before a teacher sees it",
+  "table_heading": "The scores at a glance",
+  "table_note": "Scores are out of 10 and never round up. Click any cell to go to its evidence.",
+  "native_ear": "Native ear: none yet."
+ },
+ "index.toc": {
+  "heading": "On this page",
+  "toggle": "Contents"
+ },
+ "index.earlier": {
+  "heading": "The earlier suite of languages",
+  "lead": "The same four tests were run in October 2026 on isiZulu, isiXhosa and Sesotho, and more briefly on Sepedi, Afrikaans and Setswana [[fn:fn-earlier-round]]. All six came out GREEN: lesson plans 9.2 to 9.9, listening 7.8 to 9.1, coaching 9.3 to 9.5, speaking 9.3 to 9.9. Scores here sit in the same range, but the two sets are not strictly like for like: the speech recordings differ, the reader models are newer, and coaching here used public recordings."
+ },
+ "index.method": {
+  "heading": "How we tested",
+  "lead": "Two pipelines, three languages, English as the control; every score compares Rumi's output with a known-good reference by script.",
+  "bullets": [
+   "Curriculum page to lesson plan: Rumi reads the official CAPS pages and the Department's Grade 1 workbook from images [[fn:fn-caps-ssw]] [[fn:fn-wb-ssw]], cuts Term 1 into fifty traceable days, and drafts a full scripted lesson; checked against the official file's own text and published readers [[fn:fn-asb]].",
+   "Lesson recording to coaching report: the best transcription engine writes the transcript; Rumi reads it three times, quotes a timed line for every step, and writes the debrief [[fn:fn-yt-ssw]] [[fn:fn-yt-tso]].",
+   "Listening is scored on 70 short read prompts per language with human transcripts [[fn:fn-nchlt]]; speaking by turning text into speech and back into text."
+  ],
+  "samples": "Feasibility-sized samples, not a benchmark: 66 official pages, 18 lessons and 3 term plans, 280 read speech clips, 6 public recordings, 6 spoken sentences in 8 voices per language.",
+  "limits": "Listening scores come from read speech in quiet rooms, an upper bound for a Grade 1 classroom. The World Bank structure check [[fn:fn-wb-tool]] is AI-judged, so it sits beside the lesson-plan score, never inside it.",
+  "diagram_lp": [
+   "Official pages",
+   "Vision reading, checked letter by letter against the official file",
+   "Term plan: 50 days traced to the curriculum",
+   "Lesson draft + voice note",
+   "Structure check · real-word check · back-translation"
+  ],
+  "diagram_coach": [
+   "Public lesson recording",
+   "Best transcription engine, second engine as a check",
+   "Steps seen / partly / not shown, each with a timed quote",
+   "Debrief: questions, five-step plan, next step",
+   "Grounding · coverage · stability"
+  ],
+  "review_line": "One review page is open to anyone who speaks the language: the [Speaking review](speak.html) plays the same five sentences in five voices, names hidden. A one-page version of the results is [here](summary.html)."
+ },
+ "index.languages": {
+  "heading": "The three languages",
+  "lead": "Each page shows a lesson plan, a public recording being transcribed, the coach's report on that recording, and a conversation with Rumi speaking.",
+  "cards": {
+   "ss": {
+    "line": "The cleanest result of the three: the lowest listening error and a voice a machine hears perfectly. Its two recordings have no learners in them."
+   },
+   "ts": {
+    "line": "The fullest evidence: three real classroom lessons, and the one language where an open model beats every commercial engine at listening."
+   },
+   "nr": {
+    "line": "The thinnest evidence: no lesson recording exists yet, so coaching could not be measured, and the most phrases flagged for a coach."
+   }
+  }
+ },
+ "index.scheme": {
+  "heading": "The term plans and the results, as spreadsheets",
+  "lead": "Term 1 of Grade 1 Home Language, cut into fifty teaching days per language; every day traces to a curriculum line and a workbook page.",
+  "bullets": [
+   "One tab per language. Each day quotes CAPS in the language with its printed page, and names the workbook worksheet and pages.",
+   "A script found every quote on the page it cites. That proves the reference is real; a first-language teacher decides whether it is the right one for the day.",
+   "The results spreadsheet holds every score on this site with its raw rows: each page read, each clip heard, each sentence spoken."
+  ],
+  "cta": "Download the term plans (spreadsheet)",
+  "results_cta": "Download all results (spreadsheet)"
+ },
+ "index.ship": {
+  "heading": "What it would take to ship",
+  "lead": "The infrastructure work is small and known; the expensive part is one first-language reviewer per language for about an hour.",
+  "columns": [
+   "Action",
+   "Languages",
+   "Who"
+  ],
+  "rows": [
+   [
+    "Review the flagged lesson phrases and lines, one transcript and the six spoken sentences",
+    "all three",
+    "one Foundation Phase teacher or coach per language, about an hour"
+   ],
+   [
+    "Rate the South African voices blind on the speaking review; record one consented three-minute clip if none passes",
+    "all three",
+    "first-language listeners, ten minutes each; then VVOB"
+   ],
+   [
+    "Share one phone-recorded classroom lesson per language, with a short checked transcript",
+    "all three; isiNdebele first, it has none",
+    "VVOB"
+   ],
+   [
+    "Use the best-scoring engine per language for transcription, with a second engine as an agreement gate",
+    "all three",
+    "Rumi"
+   ],
+   [
+    "Keep the back-translation check and the uncertain-phrase list in the lesson pipeline",
+    "all three",
+    "Rumi"
+   ]
+  ]
+ },
+ "index.cost": {
+  "heading": "What this cost",
+  "lead": "About $28 of metered model calls for three languages and four capabilities.",
+  "columns": [
+   "Spend",
+   "Amount"
+  ],
+  "rows": [
+   [
+    "Page reading",
+    "$4.03"
+   ],
+   [
+    "Lesson plans",
+    "$9.14"
+   ],
+   [
+    "Listening",
+    "$6.87"
+   ],
+   [
+    "Speaking (the listening half)",
+    "$3.55"
+   ],
+   [
+    "Public recordings and coaching",
+    "$4.60"
+   ],
+   [
+    "Total",
+    "$28.20"
+   ]
+  ],
+  "note": "Read from our spend ledger. Voice synthesis ran on a subscription and is not metered here; the open speech models ran on our own machine at no charge."
+ },
+ "index.sources": {
+  "heading": "Sources",
+  "lead": "Every document, recording and dataset used, linked to the exact file. Public recordings are linked, not re-hosted."
+ },
+ "index.footer": {
+  "line": "Built by Rumi. Lesson plans, transcripts, reports and voices on this site are Rumi drafts. Nothing here has been checked by a first-language speaker of siSwati, Xitsonga or isiNdebele yet.",
+  "video_credit": "Recordings on the language pages are public YouTube videos and play from YouTube; they belong to their uploaders. Names in transcripts are replaced by [learner], [teacher] and [school]."
+ },
+ "ui": {
+  "status_not_observed": "Not shown in this recording",
+  "legend_ts": "Every timestamp plays that moment in the recording above."
+ },
+ "ss": {
+  "verdict": {
+   "heading": "siSwati at a glance",
+   "native_ear": "Native ear: pending. No first-language speaker has checked anything on this page yet.",
+   "chips": {
+    "Q1": "Lesson plans",
+    "Q2": "Listening",
+    "Q3": "Coaching",
+    "Q4": "Speaking"
+   },
+   "lead": "GREEN on the 4 automated tests run. Rumi reads the official siSwati pages almost letter-perfectly, the best listening engine gets 3.7% of characters wrong on read speech, and a machine recovers the words Rumi speaks. Whether it sounds right to a siSwati speaker is not yet known.",
+   "material": "Material: CAPS [[fn:fn-caps-ssw]], the Grade 1 workbook [[fn:fn-wb-ssw]], 21 readers [[fn:fn-asb]], a speech set [[fn:fn-nchlt]], public recordings [[fn:fn-yt-ssw]]. The same tests as an earlier round on isiZulu, isiXhosa and Sesotho [[fn:fn-earlier-round]]."
+  },
+  "lesson_plans": {
+   "heading": "Lesson plans",
+   "lead": "Score 9.9: Rumi reads the official pages faithfully and cuts Term 1 into fifty traceable days.",
+   "bullets": [
+    "Page reading: 0.1% of characters wrong across 22 official pages. The misses we checked were printer stamps and letters inside a picture, not words a learner reads.",
+    "The term-plan and real-word checks are at their ceiling: they show nothing is broken, not that the language is good.",
+    "6 uncertain phrases and 8 flagged lines across three lessons await a first-language coach."
+   ],
+   "note": "Beside the score: World Bank structure check 9.0 (AI-judged, two graders, three lessons) [[fn:fn-wb-tool]]."
+  },
+  "vision": {
+   "heading": "Why vision first",
+   "caption_left": "The Department's workbook page [[fn:fn-wb-ssw]]",
+   "caption_right": "Rumi's reconstruction of the page",
+   "chips": {
+    "learner_visible": "Every word a learner sees, this page",
+    "overall": "Page reading, all test pages"
+   },
+   "lead": "A lesson plan quotes the book, so Rumi first rebuilds each page as a learner sees it: every word, the activity and its instruction, what each picture shows, and the page number."
+  },
+  "lp_sample": {
+   "heading": "The lesson-plan sample",
+   "pdf": "Open the lesson (PDF)",
+   "reviewer_pdf": "English reviewer copy (PDF)",
+   "backtranslation_heading": "What the in-language line actually says",
+   "backtranslation_columns": [
+    "Line on the teacher page",
+    "What it says (second model)",
+    "What it should say"
+   ],
+   "lead": "Week 3, Day 2 of Grade 1 Home Language: a full structured day, teacher talk scripted, every step timed.",
+   "note": "The whole term, day by day: [open the 50-day term plan (spreadsheet)](assets/sheets/term-plans.xlsx). The reviewer copy lists the phrases the writer was unsure of."
+  },
+  "voice_note": {
+   "heading": "The teacher's voice note",
+   "lead": "The voice note a teacher receives with the lesson, read by Thandi, a South African voice from the ElevenLabs library; no first-language siSwati speaker has heard it yet."
+  },
+  "listening": {
+   "heading": "Listening",
+   "english_toggle": "English",
+   "names_note": "Names in the recording become [learner], [teacher] and [school]. The transcript is a machine draft; times are approximate.",
+   "score_line": "Gemini 3.8 Flash on 70 short read prompts with human transcripts: 3.7% of characters wrong; South African English from the same set 1.5%.",
+   "lead": "Score 9.2: the best engine gets 3.7% of characters wrong on read siSwati.",
+   "bullets": [
+    "The runner-up gets 4.7% [[fn:fn-nchlt]]. On the public recordings two engines disagree on 4.3% to 7.1% of characters: real speech is harder than read speech.",
+    "No commercial provider lists siSwati. Two speech-only services got 12.3% and 50.4% of characters wrong.",
+    "An open model trained on South African speech gets 10.3%; its plain version, never taught siSwati, 46.9% [[fn:fn-whisper]]."
+   ],
+   "note": "Read speech in quiet rooms is an upper bound for a classroom. Every engine's numbers are in the [results spreadsheet](assets/sheets/results.xlsx)."
+  },
+  "coaching": {
+   "heading": "Coaching",
+   "not_graded": "The teacher is never graded: steps seen, partly seen or not shown, each with a timed quote, and one next step.",
+   "accuracy_heading": "How well Rumi observed",
+   "accuracy_note": "These measure Rumi, not the teacher: quotes found, items filled, and whether three readings saw the same thing. Quotes are checked against a machine transcript nobody has corrected.",
+   "debrief_heading": "The spoken debrief",
+   "debrief_note": "Read by Thandi, the same voice as the conversation below. No first-language siSwati speaker has heard it yet.",
+   "lead": "Score 9.5, measured on 2 public lesson recordings: 19 of 19 of Rumi's quotes found word for word, every report item filled, and three readings agreed on 16 of 20 items.",
+   "bullets": [
+    "The report below is on the recording that plays above; every timestamp seeks it. These are public YouTube lessons, not VVOB classrooms [[fn:fn-yt-ssw]], and the checklist is our own rebuild.",
+    "Rumi marked 0 items seen, 11 partly and 9 not shown. A reading that cautious is easy to repeat, so the agreement flatters the score.",
+    "No learners are heard in these recordings: they were filmed for learners at home. Rumi marks the learner items \"not shown\" and does not guess."
+   ]
+  },
+  "speaking": {
+   "heading": "Speaking",
+   "chat_heading": "A conversation with Rumi",
+   "chat_note": "The teacher types; Rumi answers in voice notes. Rumi's lines were drafted and checked by two AI models; the words and the voice still need a native ear.",
+   "score_line": "ElevenLabs eleven_v4, voice Thandi: 0.0% of characters lost on the text-to-speech-to-text round trip (6 sentences, measured). That is intelligibility to a machine, not naturalness.",
+   "lead": "Score 10.0 measures one thing: a machine recovers the words (0.0% lost on the round trip). It does not say the voice sounds like a siSwati speaker.",
+   "note": "The voice engine does not offer siSwati; it is reading siSwati text with what it knows of related languages. No AI-judged naturalness score appears here: in an earlier isiZulu test native listeners overturned one.",
+   "review_line": "Help us choose: [rate the siSwati voices →](speak.html?lang=ss). The same five sentences in five voices, blind; about ten minutes.",
+   "trials_heading": "Other voices, reading the same sentence (round-trip loss only)"
+  },
+  "ship": {
+   "heading": "What it would take to ship siSwati",
+   "bullets": [
+    "About an hour from one first-language Foundation Phase teacher or coach: the 6 uncertain phrases, the 8 flagged lines, one transcript and the six spoken sentences.",
+    "Ten minutes on the speaking review to rate the voices blind; then a three-minute consented recording if no voice passes.",
+    "One phone-recorded siSwati classroom lesson from VVOB with a short checked transcript, so listening and coaching are measured on real classroom audio."
+   ]
+  },
+  "footnotes": {
+   "heading": "Sources for this page"
+  }
+ },
+ "ts": {
+  "verdict": {
+   "heading": "Xitsonga at a glance",
+   "native_ear": "Native ear: pending. No first-language speaker has checked anything on this page yet.",
+   "chips": {
+    "Q1": "Lesson plans",
+    "Q2": "Listening",
+    "Q3": "Coaching",
+    "Q4": "Speaking"
+   },
+   "lead": "GREEN on the 4 automated tests run. Rumi reads the official Xitsonga pages almost letter-perfectly, the best listening engine gets 3.5% of characters wrong on read speech, and a machine recovers the words Rumi speaks. Whether it sounds right to a Xitsonga speaker is not yet known.",
+   "material": "Material: CAPS [[fn:fn-caps-tso]], the Grade 1 workbook [[fn:fn-wb-tso]], 25 readers [[fn:fn-asb]], a speech set [[fn:fn-nchlt]], public recordings [[fn:fn-yt-tso]]. The same tests as an earlier round on isiZulu, isiXhosa and Sesotho [[fn:fn-earlier-round]]."
+  },
+  "lesson_plans": {
+   "heading": "Lesson plans",
+   "lead": "Score 9.9: Rumi reads the official pages faithfully and cuts Term 1 into fifty traceable days.",
+   "bullets": [
+    "Page reading: 0.2% of characters wrong across 22 official pages. The misses we checked were printer stamps and letters inside a picture, not words a learner reads.",
+    "The term-plan and real-word checks are at their ceiling: they show nothing is broken, not that the language is good.",
+    "43 uncertain phrases and 12 flagged lines across three lessons await a first-language coach."
+   ],
+   "note": "Beside the score: World Bank structure check 10.0 (AI-judged, two graders, three lessons) [[fn:fn-wb-tool]]."
+  },
+  "vision": {
+   "heading": "Why vision first",
+   "caption_left": "The Department's workbook page [[fn:fn-wb-tso]]",
+   "caption_right": "Rumi's reconstruction of the page",
+   "chips": {
+    "learner_visible": "Every word a learner sees, this page",
+    "overall": "Page reading, all test pages"
+   },
+   "lead": "A lesson plan quotes the book, so Rumi first rebuilds each page as a learner sees it: every word, the activity and its instruction, what each picture shows, and the page number."
+  },
+  "lp_sample": {
+   "heading": "The lesson-plan sample",
+   "pdf": "Open the lesson (PDF)",
+   "reviewer_pdf": "English reviewer copy (PDF)",
+   "backtranslation_heading": "What the in-language line actually says",
+   "backtranslation_columns": [
+    "Line on the teacher page",
+    "What it says (second model)",
+    "What it should say"
+   ],
+   "lead": "Week 3, Day 2 of Grade 1 Home Language: a full structured day, teacher talk scripted, every step timed.",
+   "note": "The whole term, day by day: [open the 50-day term plan (spreadsheet)](assets/sheets/term-plans.xlsx). The reviewer copy lists the phrases the writer was unsure of."
+  },
+  "voice_note": {
+   "heading": "The teacher's voice note",
+   "lead": "The voice note a teacher receives with the lesson, read by Katlego, a South African voice from the ElevenLabs library; no first-language Xitsonga speaker has heard it yet."
+  },
+  "listening": {
+   "heading": "Listening",
+   "english_toggle": "English",
+   "names_note": "Names in the recording become [learner], [teacher] and [school]. The transcript is a machine draft; times are approximate.",
+   "score_line": "An open speech model trained on South African speech on 70 short read prompts with human transcripts: 3.5% of characters wrong.",
+   "lead": "Score 9.3: the best engine gets 3.5% of characters wrong on read Xitsonga.",
+   "bullets": [
+    "The runner-up gets 3.8% [[fn:fn-nchlt]]. On the public recordings two engines disagree on 15.4% to 19.9% of characters: real speech is harder than read speech.",
+    "No commercial provider lists Xitsonga. Two speech-only services got 21.9% and 40.4% of characters wrong.",
+    "An open model trained on South African speech gets 3.5%; its plain version, never taught Xitsonga, 102.5% [[fn:fn-whisper]]."
+   ],
+   "note": "Read speech in quiet rooms is an upper bound for a classroom. Every engine's numbers are in the [results spreadsheet](assets/sheets/results.xlsx)."
+  },
+  "coaching": {
+   "heading": "Coaching",
+   "not_graded": "The teacher is never graded: steps seen, partly seen or not shown, each with a timed quote, and one next step.",
+   "accuracy_heading": "How well Rumi observed",
+   "accuracy_note": "These measure Rumi, not the teacher: quotes found, items filled, and whether three readings saw the same thing. Quotes are checked against a machine transcript nobody has corrected.",
+   "debrief_heading": "The spoken debrief",
+   "debrief_note": "Read by Katlego, the same voice as the conversation below. No first-language Xitsonga speaker has heard it yet.",
+   "lead": "Score 10.0, measured on 3 public lesson recordings: 46 of 46 of Rumi's quotes found word for word, every report item filled, and three readings agreed on 30 of 30 items.",
+   "bullets": [
+    "The report below is on the recording that plays above; every timestamp seeks it. These are public YouTube lessons, not VVOB classrooms [[fn:fn-yt-tso]], and the checklist is our own rebuild.",
+    "Rumi marked 0 items seen, 22 partly and 8 not shown. A reading that cautious is easy to repeat, so the agreement flatters the score."
+   ]
+  },
+  "speaking": {
+   "heading": "Speaking",
+   "chat_heading": "A conversation with Rumi",
+   "chat_note": "The teacher types; Rumi answers in voice notes. Rumi's lines were drafted and checked by two AI models; the words and the voice still need a native ear.",
+   "score_line": "ElevenLabs eleven_v4, voice Katlego: 1.5% of characters lost on the text-to-speech-to-text round trip (6 sentences, measured). That is intelligibility to a machine, not naturalness.",
+   "lead": "Score 9.8 measures one thing: a machine recovers the words (1.5% lost on the round trip). It does not say the voice sounds like a Xitsonga speaker.",
+   "note": "The voice engine does not offer Xitsonga; it is reading Xitsonga text with what it knows of related languages. No AI-judged naturalness score appears here: in an earlier isiZulu test native listeners overturned one. A stock voice that is not South African lost even less (1.0%), which shows how little this number says about accent.",
+   "review_line": "Help us choose: [rate the Xitsonga voices →](speak.html?lang=ts). The same five sentences in five voices, blind; about ten minutes.",
+   "trials_heading": "Other voices, reading the same sentence (round-trip loss only)"
+  },
+  "ship": {
+   "heading": "What it would take to ship Xitsonga",
+   "bullets": [
+    "About an hour from one first-language Foundation Phase teacher or coach: the 43 uncertain phrases, the 12 flagged lines, one transcript and the six spoken sentences.",
+    "Ten minutes on the speaking review to rate the voices blind; then a three-minute consented recording if no voice passes.",
+    "One phone-recorded Xitsonga classroom lesson from VVOB with a short checked transcript, so listening and coaching are measured on real classroom audio."
+   ]
+  },
+  "footnotes": {
+   "heading": "Sources for this page"
+  }
+ },
+ "nr": {
+  "verdict": {
+   "heading": "isiNdebele at a glance",
+   "native_ear": "Native ear: pending. No first-language speaker has checked anything on this page yet.",
+   "chips": {
+    "Q1": "Lesson plans",
+    "Q2": "Listening",
+    "Q3": "Coaching",
+    "Q4": "Speaking"
+   },
+   "lead": "GREEN on the 3 automated tests that could be run. Rumi reads the official isiNdebele pages almost letter-perfectly, the best listening engine gets 5.0% of characters wrong on read speech, and a machine recovers the words Rumi speaks. Whether it sounds right to a isiNdebele speaker is not yet known.",
+   "material": "Material: CAPS [[fn:fn-caps-nbl]], the Grade 1 workbook [[fn:fn-wb-nbl]], 28 readers [[fn:fn-asb]], a speech set [[fn:fn-nchlt]], public recordings [[fn:fn-yt-nbl]]. The same tests as an earlier round on isiZulu, isiXhosa and Sesotho [[fn:fn-earlier-round]]."
+  },
+  "lesson_plans": {
+   "heading": "Lesson plans",
+   "lead": "Score 9.9: Rumi reads the official pages faithfully and cuts Term 1 into fifty traceable days.",
+   "bullets": [
+    "Page reading: 0.6% of characters wrong across 22 official pages. The misses we checked were printer stamps and letters inside a picture, not words a learner reads.",
+    "The term-plan and real-word checks are at their ceiling: they show nothing is broken, not that the language is good.",
+    "54 uncertain phrases and 21 flagged lines across three lessons await a first-language coach."
+   ],
+   "note": "Beside the score: World Bank structure check 9.6 (AI-judged, two graders, three lessons) [[fn:fn-wb-tool]]."
+  },
+  "vision": {
+   "heading": "Why vision first",
+   "caption_left": "The Department's workbook page [[fn:fn-wb-nbl]]",
+   "caption_right": "Rumi's reconstruction of the page",
+   "chips": {
+    "learner_visible": "Every word a learner sees, this page",
+    "overall": "Page reading, all test pages"
+   },
+   "lead": "A lesson plan quotes the book, so Rumi first rebuilds each page as a learner sees it: every word, the activity and its instruction, what each picture shows, and the page number."
+  },
+  "lp_sample": {
+   "heading": "The lesson-plan sample",
+   "pdf": "Open the lesson (PDF)",
+   "reviewer_pdf": "English reviewer copy (PDF)",
+   "backtranslation_heading": "What the in-language line actually says",
+   "backtranslation_columns": [
+    "Line on the teacher page",
+    "What it says (second model)",
+    "What it should say"
+   ],
+   "lead": "Week 3, Day 2 of Grade 1 Home Language: a full structured day, teacher talk scripted, every step timed.",
+   "note": "The whole term, day by day: [open the 50-day term plan (spreadsheet)](assets/sheets/term-plans.xlsx). The reviewer copy lists the phrases the writer was unsure of."
+  },
+  "voice_note": {
+   "heading": "The teacher's voice note",
+   "lead": "The voice note a teacher receives with the lesson, read by Nassdaq, a South African voice from the ElevenLabs library; no first-language isiNdebele speaker has heard it yet."
+  },
+  "listening": {
+   "heading": "Listening",
+   "english_toggle": "English",
+   "names_note": "Names in the recording become [learner], [teacher] and [school]. The transcript is a machine draft; times are approximate.",
+   "score_line": "Gemini 3.1 Pro on 70 short read prompts with human transcripts: 5.0% of characters wrong; South African English from the same set 1.8%.",
+   "lead": "Score 9.0: the best engine gets 5.0% of characters wrong on read isiNdebele.",
+   "bullets": [
+    "The runner-up gets 6.5% [[fn:fn-nchlt]]. On the public recordings two engines disagree on 14.7% of characters: real speech is harder than read speech.",
+    "No commercial provider lists isiNdebele. Two speech-only services got 9.7% and 38.5% of characters wrong.",
+    "An open model trained on South African speech gets 6.7%; its plain version, never taught isiNdebele, 64.4% [[fn:fn-whisper]]."
+   ],
+   "note": "Read speech in quiet rooms is an upper bound for a classroom. Every engine's numbers are in the [results spreadsheet](assets/sheets/results.xlsx)."
+  },
+  "coaching": {
+   "heading": "Coaching",
+   "lead": "Not measurable yet.",
+   "bullets": [
+    "Coaching needs a recording of a lesson. No public isiNdebele classroom recording could be found; the one recording here is a radio interview [[fn:fn-yt-nbl]].",
+    "A radio interview has no lesson steps to coach, so we did not invent a substitute. It is used for the listening check above."
+   ],
+   "none": "No coaching report: there is no isiNdebele lesson recording yet. One phone-recorded classroom lesson would let us run it."
+  },
+  "speaking": {
+   "heading": "Speaking",
+   "chat_heading": "A conversation with Rumi",
+   "chat_note": "The teacher types; Rumi answers in voice notes. Rumi's lines were drafted and checked by two AI models; the words and the voice still need a native ear.",
+   "score_line": "ElevenLabs eleven_v4, voice Nassdaq: 1.8% of characters lost on the text-to-speech-to-text round trip (6 sentences, measured). That is intelligibility to a machine, not naturalness.",
+   "lead": "Score 9.8 measures one thing: a machine recovers the words (1.8% lost on the round trip). It does not say the voice sounds like a isiNdebele speaker.",
+   "note": "The voice engine does not offer isiNdebele; it is reading isiNdebele text with what it knows of related languages. No AI-judged naturalness score appears here: in an earlier isiZulu test native listeners overturned one.",
+   "review_line": "Help us choose: [rate the isiNdebele voices →](speak.html?lang=nr). The same five sentences in five voices, blind; about ten minutes.",
+   "trials_heading": "Other voices, reading the same sentence (round-trip loss only)"
+  },
+  "ship": {
+   "heading": "What it would take to ship isiNdebele",
+   "bullets": [
+    "About an hour from one first-language Foundation Phase teacher or coach: the 54 uncertain phrases, the 21 flagged lines, one transcript and the six spoken sentences.",
+    "Ten minutes on the speaking review to rate the voices blind; then a three-minute consented recording if no voice passes.",
+    "One phone-recorded isiNdebele classroom lesson from VVOB with a short checked transcript, so listening and coaching are measured on real classroom audio; for isiNdebele it is the only way to measure coaching at all."
+   ]
+  },
+  "footnotes": {
+   "heading": "Sources for this page"
+  }
+ }
+}

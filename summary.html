@@ -17,7 +17,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="inner">
   <a class="brand" href="index.html" aria-label="Rumi in South African languages — overview"><img src="assets/img/rumi-mark.png" alt="Rumi"><span>South African languages</span></a>
-  <nav class="lang-switch" aria-label="Pages"><a href="index.html">Overview</a><a href="ss.html">siSwati</a><a href="ts.html">Xitsonga</a><a href="nr.html">isiNdebele</a><a href="speak.html">Speaking review</a><a href="summary.html" aria-current="page">Summary</a></nav>
+  <nav class="lang-switch" aria-label="Pages"><a href="index.html">Overview</a><a href="ss.html">siSwati</a><a href="ts.html">Xitsonga</a><a href="nr.html">isiNdebele</a><a href="speak.html">Speaking review</a></nav>
 </div></header>
 <div class="layout">
   <aside class="toc-desktop"><nav class="toc"><p class="toc-title">On this page</p><ol><li><a href="#top">The answer</a></li><li><a href="#scores">Scores</a></li><li><a href="#means">What the numbers say</a></li><li><a href="#ship">What it would take</a></li></ol></nav></aside>
@@ -77,5 +77,13 @@
 </div>
 <footer class="site-footer"><p><img src="assets/img/rumi-mark.png" alt=""><span>Built by Rumi. Lesson plans, transcripts and voices on this site are Rumi drafts. Nothing here has been checked by a first-language speaker of siSwati, Xitsonga or isiNdebele yet.</span></p>
 <p>Measured 24–25 December 2026 · every number is labelled measured, proxy, AI-judged or intelligible to a machine.</p></footer>
+<script>
+// the contents list marks the section being read
+(function () {
+  const links = document.querySelectorAll(".toc a[href^='#']");
+  const obs = new IntersectionObserver((ents) => ents.forEach((e) => { if (e.isIntersecting) links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id)); }), { rootMargin: "-20% 0px -70% 0px" });
+  links.forEach((a) => { const s = document.getElementById(a.getAttribute("href").slice(1)); if (s) obs.observe(s); });
+})();
+</script>
 </body>
 </html>
