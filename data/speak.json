@@ -1,0 +1,293 @@
+{
+ "ss": {
+  "name": "siSwati",
+  "sentences": [
+   {
+    "i": 0,
+    "text": "Sawubona, mfundzisi! Ngiyajabula kutfola umlayeto wakho.",
+    "en": "Hello, teacher! I am glad to get your message."
+   },
+   {
+    "i": 1,
+    "text": "Sihambe njani sifundvo semafonikhi salamuhla?",
+    "en": "How did today's phonics lesson go?"
+   },
+   {
+    "i": 2,
+    "text": "Kusasa, cala ngemizuzu lemihlanu yekuphindza imisindvo: wena usho umsindvo, bafundzi bawuphindze, bese bawubhala emoyeni.",
+    "en": "Tomorrow, start with five minutes of sound revision: you say the sound, the learners repeat it, then they write it in the air."
+   },
+   {
+    "i": 3,
+    "text": "Wenta umsebenti lomuhle kakhulu, mfundzisi.",
+    "en": "You are doing very good work, teacher."
+   },
+   {
+    "i": 5,
+    "text": "Ngumuphi umsindvo lotawufundzisa ngeliviki lelitako?",
+    "en": "Which sound will you teach next week?"
+   }
+  ],
+  "voices": [
+   {
+    "key": "v1",
+    "name": "ElevenLabs eleven_v4 · Neo",
+    "cer": "0.9%",
+    "clips": {
+     "0": "assets/audio/ssw_neo_0.mp3",
+     "1": "assets/audio/ssw_neo_1.mp3",
+     "2": "assets/audio/ssw_neo_2.mp3",
+     "3": "assets/audio/ssw_neo_3.mp3",
+     "4": "assets/audio/ssw_neo_4.mp3",
+     "5": "assets/audio/ssw_neo_5.mp3"
+    }
+   },
+   {
+    "key": "v2",
+    "name": "ElevenLabs eleven_v4 · Katlego",
+    "cer": "1.8%",
+    "clips": {
+     "0": "assets/audio/ssw_katlego_0.mp3",
+     "1": "assets/audio/ssw_katlego_1.mp3",
+     "2": "assets/audio/ssw_katlego_2.mp3",
+     "3": "assets/audio/ssw_katlego_3.mp3",
+     "4": "assets/audio/ssw_katlego_4.mp3",
+     "5": "assets/audio/ssw_katlego_5.mp3"
+    }
+   },
+   {
+    "key": "v3",
+    "name": "ElevenLabs eleven_v4 · Nassdaq",
+    "cer": "0.9%",
+    "clips": {
+     "0": "assets/audio/ssw_nassdaq_0.mp3",
+     "1": "assets/audio/ssw_nassdaq_1.mp3",
+     "2": "assets/audio/ssw_nassdaq_2.mp3",
+     "3": "assets/audio/ssw_nassdaq_3.mp3",
+     "4": "assets/audio/ssw_nassdaq_4.mp3",
+     "5": "assets/audio/ssw_nassdaq_5.mp3"
+    }
+   },
+   {
+    "key": "v4",
+    "name": "ElevenLabs eleven_v4 · Thandi",
+    "cer": "0.0%",
+    "clips": {
+     "0": "assets/audio/ssw_thandi_0.mp3",
+     "1": "assets/audio/ssw_thandi_1.mp3",
+     "2": "assets/audio/ssw_thandi_2.mp3",
+     "3": "assets/audio/ssw_thandi_3.mp3",
+     "4": "assets/audio/ssw_thandi_4.mp3",
+     "5": "assets/audio/ssw_thandi_5.mp3"
+    }
+   },
+   {
+    "key": "v5",
+    "name": "ElevenLabs eleven_v4 · Sarah (stock, not South African)",
+    "cer": "0.3%",
+    "clips": {
+     "0": "assets/audio/ssw_sarah_0.mp3",
+     "1": "assets/audio/ssw_sarah_1.mp3",
+     "2": "assets/audio/ssw_sarah_2.mp3",
+     "3": "assets/audio/ssw_sarah_3.mp3",
+     "4": "assets/audio/ssw_sarah_4.mp3",
+     "5": "assets/audio/ssw_sarah_5.mp3"
+    }
+   }
+  ]
+ },
+ "ts": {
+  "name": "Xitsonga",
+  "sentences": [
+   {
+    "i": 0,
+    "text": "Ndza mi xeweta, mudyondzisi! Ndzi tsakile ku kuma rungula ra n'wina.",
+    "en": "Hello, teacher! I am glad to get your message."
+   },
+   {
+    "i": 1,
+    "text": "Xana dyondzo ya fonikisi ya namuntlha yi fambe njhani?",
+    "en": "How did today's phonics lesson go?"
+   },
+   {
+    "i": 2,
+    "text": "Mundzuku, sungulani hi timinete ta ntlhanu to pfuxeta mimpfumawulo: n'wina mi vula mpfumawulo, vadyondzi va wu vuyelela, kutani va wu tsala emoyeni.",
+    "en": "Tomorrow, start with five minutes of sound revision: you say the sound, the learners repeat it, then they write it in the air."
+   },
+   {
+    "i": 3,
+    "text": "Mi endla ntirho lowunene swinene, mudyondzisi.",
+    "en": "You are doing very good work, teacher."
+   },
+   {
+    "i": 5,
+    "text": "Xana i mpfumawulo wihi lowu mi nga ta wu dyondzisa vhiki leri taka?",
+    "en": "Which sound will you teach next week?"
+   }
+  ],
+  "voices": [
+   {
+    "key": "v1",
+    "name": "ElevenLabs eleven_v4 · Neo",
+    "cer": "13.9%",
+    "clips": {
+     "0": "assets/audio/tso_neo_0.mp3",
+     "1": "assets/audio/tso_neo_1.mp3",
+     "2": "assets/audio/tso_neo_2.mp3",
+     "3": "assets/audio/tso_neo_3.mp3",
+     "4": "assets/audio/tso_neo_4.mp3",
+     "5": "assets/audio/tso_neo_5.mp3"
+    }
+   },
+   {
+    "key": "v2",
+    "name": "ElevenLabs eleven_v4 · Katlego",
+    "cer": "1.5%",
+    "clips": {
+     "0": "assets/audio/tso_katlego_0.mp3",
+     "1": "assets/audio/tso_katlego_1.mp3",
+     "2": "assets/audio/tso_katlego_2.mp3",
+     "3": "assets/audio/tso_katlego_3.mp3",
+     "4": "assets/audio/tso_katlego_4.mp3",
+     "5": "assets/audio/tso_katlego_5.mp3"
+    }
+   },
+   {
+    "key": "v3",
+    "name": "ElevenLabs eleven_v4 · Nassdaq",
+    "cer": "7.0%",
+    "clips": {
+     "0": "assets/audio/tso_nassdaq_0.mp3",
+     "1": "assets/audio/tso_nassdaq_1.mp3",
+     "2": "assets/audio/tso_nassdaq_2.mp3",
+     "3": "assets/audio/tso_nassdaq_3.mp3",
+     "4": "assets/audio/tso_nassdaq_4.mp3",
+     "5": "assets/audio/tso_nassdaq_5.mp3"
+    }
+   },
+   {
+    "key": "v4",
+    "name": "ElevenLabs eleven_v4 · Thandi",
+    "cer": "2.3%",
+    "clips": {
+     "0": "assets/audio/tso_thandi_0.mp3",
+     "1": "assets/audio/tso_thandi_1.mp3",
+     "2": "assets/audio/tso_thandi_2.mp3",
+     "3": "assets/audio/tso_thandi_3.mp3",
+     "4": "assets/audio/tso_thandi_4.mp3",
+     "5": "assets/audio/tso_thandi_5.mp3"
+    }
+   },
+   {
+    "key": "v5",
+    "name": "ElevenLabs eleven_v4 · Sarah (stock, not South African)",
+    "cer": "1.0%",
+    "clips": {
+     "0": "assets/audio/tso_sarah_0.mp3",
+     "1": "assets/audio/tso_sarah_1.mp3",
+     "2": "assets/audio/tso_sarah_2.mp3",
+     "3": "assets/audio/tso_sarah_3.mp3",
+     "4": "assets/audio/tso_sarah_4.mp3",
+     "5": "assets/audio/tso_sarah_5.mp3"
+    }
+   }
+  ]
+ },
+ "nr": {
+  "name": "isiNdebele",
+  "sentences": [
+   {
+    "i": 0,
+    "text": "Lotjhani, titjhere! Ngithabile ukufumana umlayezo wakho.",
+    "en": "Hello, teacher! I am glad to get your message."
+   },
+   {
+    "i": 1,
+    "text": "Isifundo sefonikhsi sanamhlanjesi sihambe njani?",
+    "en": "How did today's phonics lesson go?"
+   },
+   {
+    "i": 2,
+    "text": "Kusasa, thoma ngemizuzu emihlanu yokubuyekeza imisindo: wena uthi umsindo, abafundi bawubuyelele, ngemva kwalokho bawutlole emoyeni.",
+    "en": "Tomorrow, start with five minutes of sound revision: you say the sound, the learners repeat it, then they write it in the air."
+   },
+   {
+    "i": 3,
+    "text": "Wenza umsebenzi omuhle khulu, titjhere.",
+    "en": "You are doing very good work, teacher."
+   },
+   {
+    "i": 5,
+    "text": "Ngimuphi umsindo ozowufundisa iveke ezako?",
+    "en": "Which sound will you teach next week?"
+   }
+  ],
+  "voices": [
+   {
+    "key": "v1",
+    "name": "ElevenLabs eleven_v4 · Neo",
+    "cer": "6.6%",
+    "clips": {
+     "0": "assets/audio/nbl_neo_0.mp3",
+     "1": "assets/audio/nbl_neo_1.mp3",
+     "2": "assets/audio/nbl_neo_2.mp3",
+     "3": "assets/audio/nbl_neo_3.mp3",
+     "4": "assets/audio/nbl_neo_4.mp3",
+     "5": "assets/audio/nbl_neo_5.mp3"
+    }
+   },
+   {
+    "key": "v2",
+    "name": "ElevenLabs eleven_v4 · Katlego",
+    "cer": "6.3%",
+    "clips": {
+     "0": "assets/audio/nbl_katlego_0.mp3",
+     "1": "assets/audio/nbl_katlego_1.mp3",
+     "2": "assets/audio/nbl_katlego_2.mp3",
+     "3": "assets/audio/nbl_katlego_3.mp3",
+     "4": "assets/audio/nbl_katlego_4.mp3",
+     "5": "assets/audio/nbl_katlego_5.mp3"
+    }
+   },
+   {
+    "key": "v3",
+    "name": "ElevenLabs eleven_v4 · Nassdaq",
+    "cer": "1.8%",
+    "clips": {
+     "0": "assets/audio/nbl_nassdaq_0.mp3",
+     "1": "assets/audio/nbl_nassdaq_1.mp3",
+     "2": "assets/audio/nbl_nassdaq_2.mp3",
+     "3": "assets/audio/nbl_nassdaq_3.mp3",
+     "4": "assets/audio/nbl_nassdaq_4.mp3",
+     "5": "assets/audio/nbl_nassdaq_5.mp3"
+    }
+   },
+   {
+    "key": "v4",
+    "name": "ElevenLabs eleven_v4 · Thandi",
+    "cer": "4.5%",
+    "clips": {
+     "0": "assets/audio/nbl_thandi_0.mp3",
+     "1": "assets/audio/nbl_thandi_1.mp3",
+     "2": "assets/audio/nbl_thandi_2.mp3",
+     "3": "assets/audio/nbl_thandi_3.mp3",
+     "4": "assets/audio/nbl_thandi_4.mp3",
+     "5": "assets/audio/nbl_thandi_5.mp3"
+    }
+   },
+   {
+    "key": "v5",
+    "name": "ElevenLabs eleven_v4 · George (stock, not South African)",
+    "cer": "3.9%",
+    "clips": {
+     "0": "assets/audio/nbl_george_0.mp3",
+     "1": "assets/audio/nbl_george_1.mp3",
+     "2": "assets/audio/nbl_george_2.mp3",
+     "3": "assets/audio/nbl_george_3.mp3",
+     "4": "assets/audio/nbl_george_4.mp3",
+     "5": "assets/audio/nbl_george_5.mp3"
+    }
+   }
+  ]
+ }
+}

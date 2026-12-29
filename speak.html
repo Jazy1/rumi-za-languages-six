@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Speaking review — siSwati, Xitsonga, isiNdebele</title>
+<meta name="description" content="How well Rumi, an AI teaching assistant, plans lessons, listens and speaks in siSwati, Xitsonga and isiNdebele.">
+<link rel="icon" type="image/png" href="assets/img/rumi-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/round2.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="index.html" aria-label="Rumi in South African languages — overview"><img src="assets/img/rumi-mark.png" alt="Rumi"><span>South African languages</span></a>
+  <nav class="lang-switch" aria-label="Pages"><a href="index.html">Overview</a><a href="ss.html">siSwati</a><a href="ts.html">Xitsonga</a><a href="nr.html">isiNdebele</a><a href="speak.html" aria-current="page">Speaking review</a><a href="summary.html">Summary</a></nav>
+</div></header>
+<div class="layout">
+  <aside class="toc-desktop"><nav class="toc"><p class="toc-title">On this page</p><ol><li><a href="#intro">How to review</a></li><li><a href="#rate">Rate the voices</a></li></ol></nav></aside>
+  <main id="main">
+
+<section id="intro" class="hero" style="padding-top:28px">
+  <p class="kicker">Speaking review · siSwati, Xitsonga, isiNdebele</p>
+  <h1>Which voice sounds like a first-language speaker?</h1>
+  <p class="lede">Listen to the same five sentences read by five voices: four South African voices and one stock voice for comparison. The voices appear as A to E in a different order for every visitor; their names appear after you save.</p>
+  <ol class="conditions"><li>Pick your language. For each sentence, play every voice.</li><li>Rate each voice from 1 to 5 on two things: does it sound like a first-language speaker, and is the meaning clear.</li><li>Pick the best voice for the sentence, add your name once, and save. Then download your ratings and send the file back to us.</li></ol>
+  <p class="note" style="margin-top:12px">Every voice here is a candidate and a Rumi draft. The numbers shown after you save are machine round-trip scores; they say nothing about how natural a voice sounds. Your ratings are the first measure of that.</p>
+</section>
+<section id="rate" class="block">
+  <h2>Rate the voices</h2>
+  <div class="tabs2" id="tabs" role="group" aria-label="Language"></div>
+  <div class="field2"><label for="who">Your name</label><input id="who" autocomplete="name" placeholder="First name is fine"></div>
+  <div class="field2"><label for="role">Your role (optional)</label><input id="role" placeholder="Teacher, coach, subject advisor…"></div>
+  <div id="host"></div>
+  <div class="card" id="done" hidden><p class="subcard-title">Thank you</p><p id="count"></p>
+   <p><button class="btn2" id="dl" type="button">Download my ratings</button> <a class="btn2 ghost" id="mail" href="#">Email them</a></p>
+   <p class="note">Ratings are kept on this device until you download or email them. Nothing else about you is collected.</p>
+   <div id="key"></div></div>
+</section>
+<script>
+(async function () {
+  const D = await (await fetch("data/speak.json")).json();
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const KEY = "rumi-speak-round2";
+  let store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { store = {}; }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) { /* private window: keep in memory */ } };
+  let lang = new URLSearchParams(location.search).get("lang");
+  if (!D[lang]) lang = Object.keys(D)[0];
+  const order = (n, salt) => { // a different, stable order per visitor and sentence
+    store._seed = store._seed || Math.floor(Math.random() * 1e9);
+    const idx = [...Array(n).keys()]; let s = store._seed + salt * 7919;
+    for (let i = n - 1; i > 0; i--) { s = (s * 1103515245 + 12345) % 2147483648; const j = s % (i + 1); [idx[i], idx[j]] = [idx[j], idx[i]]; }
+    return idx;
+  };
+  function scale(name, lo, hi) {
+    return `<div class="scale"><span class="note">${lo}</span>` + [1,2,3,4,5].map((n) => `<label><input type="radio" name="${name}" value="${n}"><span>${n}</span></label>`).join("") + `<span class="note">${hi}</span></div>`;
+  }
+  function render() {
+    $("tabs").innerHTML = Object.entries(D).map(([c, d]) => `<button class="btn2" type="button" data-l="${c}" aria-pressed="${c === lang}">${esc(d.name)}</button>`).join("");
+    $("tabs").querySelectorAll("button").forEach((b) => b.onclick = () => { lang = b.dataset.l; render(); });
+    const d = D[lang];
+    $("host").innerHTML = d.sentences.map((s, n) => {
+      const ord = order(d.voices.length, n + lang.charCodeAt(0));
+      const voices = ord.map((vi, pos) => {
+        const v = d.voices[vi], L = "ABCDEF"[pos], id = `${lang}-${s.i}-${v.key}`;
+        return `<div class="voice"><strong>Voice ${L}</strong><audio controls preload="none" src="${v.clips[s.i]}"></audio>
+          <div><span class="note">Sounds like a first-language speaker</span>${scale("nat-" + id, "1 · not at all", "5 · completely")}</div>
+          <div><span class="note">The meaning is clear</span>${scale("mea-" + id, "1 · lost", "5 · completely clear")}</div></div>`;
+      }).join("");
+      const best = ord.map((vi, pos) => `<label><input type="radio" name="best-${lang}-${s.i}" value="${d.voices[vi].key}"><span>${"ABCDEF"[pos]}</span></label>`).join("");
+      return `<form class="rate" data-i="${s.i}"><p class="note" style="margin:0">Sentence ${n + 1} of ${d.sentences.length}</p>
+        <p lang="${lang}" style="font-size:1.1rem;font-weight:500;margin:.2em 0">${esc(s.text)}</p><p class="note"><em>${esc(s.en)}</em></p>${voices}
+        <div class="voice"><span class="note">Which voice says this sentence best?</span><div class="scale">${best}</div>
+        <div class="field2"><label>How would a teacher actually say it? (optional)</label><textarea rows="2" name="better" lang="${lang}"></textarea></div>
+        <button class="btn2" type="submit">Save my ratings for this sentence</button> <span class="note" role="status"></span></div></form>`;
+    }).join("");
+    $("host").querySelectorAll("form").forEach((f) => f.onsubmit = (ev) => {
+      ev.preventDefault();
+      const status = f.querySelector("[role=status]"), who = $("who").value.trim();
+      if (!who) { status.textContent = "Please add your name above so we know who rated this."; $("who").focus(); return; }
+      const fd = new FormData(f), rec = { lang, sentence: Number(f.dataset.i), who, role: $("role").value.trim(), at: new Date().toISOString(), voices: {}, best: null, better: fd.get("better") || "" };
+      let any = false;
+      for (const [k, v] of fd.entries()) {
+        const m = k.match(/^(nat|mea)-[a-z]+-\d+-(v\d+)$/);
+        if (m) { rec.voices[m[2]] = rec.voices[m[2]] || {}; rec.voices[m[2]][m[1] === "nat" ? "natural" : "meaning"] = Number(v); any = true; }
+        if (k.startsWith("best-")) { rec.best = v; any = true; }
+      }
+      if (!any) { status.textContent = "Rate at least one voice first, or pick the best one."; return; }
+      store.ratings = (store.ratings || []).filter((r) => !(r.lang === lang && r.sentence === rec.sentence && r.who === who)).concat(rec);
+      save(); status.textContent = "Saved, thank you."; done();
+    });
+    done();
+  }
+  function done() {
+    const mine = (store.ratings || []);
+    $("done").hidden = !mine.length;
+    if (!mine.length) return;
+    $("count").textContent = mine.length + " sentence rating" + (mine.length === 1 ? "" : "s") + " saved on this device.";
+    const rated = mine.some((r) => r.lang === lang);
+    $("key").innerHTML = rated ? "<p class='subcard-title'>The voices you rated (" + esc(D[lang].name) + ")</p><ul class='bullets'>" +
+      D[lang].voices.map((v) => `<li><strong>${v.key}</strong>: ${esc(v.name)} · ${v.cer} of characters lost on the round trip (measured, machine only)</li>`).join("") + "</ul>" : "";
+    const blob = JSON.stringify({ review: "rumi-speaking-round2", ratings: mine }, null, 1);
+    $("dl").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([blob], { type: "application/json" })); a.download = "rumi-voice-ratings.json"; a.click(); };
+    $("mail").href = "mailto:?subject=" + encodeURIComponent("Rumi voice ratings") + "&body=" + encodeURIComponent(blob);
+  }
+  render();
+})();
+</script>
+  </main>
+</div>
+<footer class="site-footer"><p><img src="assets/img/rumi-mark.png" alt=""><span>Built by Rumi. Lesson plans, transcripts and voices on this site are Rumi drafts. Nothing here has been checked by a first-language speaker of siSwati, Xitsonga or isiNdebele yet.</span></p>
+<p>Measured 24–25 December 2026 · every number is labelled measured, proxy, AI-judged or intelligible to a machine.</p></footer>
+</body>
+</html>
